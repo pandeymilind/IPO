@@ -3,7 +3,7 @@ const ipoData = {
     "other_mainboard_ipos": [
         {
             "Name": "Bombay Coated and Special Steels",
-            "GMP_Percentage": "10.37%"
+            "GMP_Percentage": "9.76%"
         },
         {
             "Name": "M.K.Sons Fine Jewels",
@@ -54,5 +54,5 @@ const ipoData = {
             "GMP_Percentage": "25.83%"
         }
     ],
-    "last_updated": "2026-11-04 15:04:44"
+    "last_updated": "2026-11-11 23:03:25"
 };
