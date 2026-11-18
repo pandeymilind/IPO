@@ -1,5 +1,18 @@
 const ipoData = {
-    "groww_open_ipos": [],
+    "groww_open_ipos": [
+        {
+            "Name": "Crystal Crop Protection",
+            "Starting": "18 Nov 2026",
+            "Ending": "20 Nov 2026",
+            "GMP_Percentage": "6.62%"
+        },
+        {
+            "Name": "Mahanadi Coalfields",
+            "Starting": "19 Nov 2026",
+            "Ending": "23 Nov 2026",
+            "GMP_Percentage": "2.28%"
+        }
+    ],
     "other_mainboard_ipos": [
         {
             "Name": "Bombay Coated and Special Steels",
@@ -30,29 +43,21 @@ const ipoData = {
             "GMP_Percentage": "22.34%"
         },
         {
-            "Name": "Zetwerk",
-            "GMP_Percentage": "0.79%"
-        },
-        {
-            "Name": "Tonbo Imaging India",
-            "GMP_Percentage": "64.57%"
+            "Name": "Bonfiglioli Transmissions",
+            "GMP_Percentage": "11.26%"
         },
         {
             "Name": "Sahajanand Medical Technologies",
             "GMP_Percentage": "4.94%"
         },
         {
-            "Name": "Bonfiglioli Transmissions",
-            "GMP_Percentage": "11.26%"
+            "Name": "Zetwerk",
+            "GMP_Percentage": "0.79%"
         },
         {
-            "Name": "Fusion CX",
-            "GMP_Percentage": "4.67%"
-        },
-        {
-            "Name": "HD Fire Protect",
-            "GMP_Percentage": "25.83%"
+            "Name": "Tonbo Imaging India",
+            "GMP_Percentage": "64.57%"
         }
     ],
-    "last_updated": "2026-11-11 23:03:25"
+    "last_updated": "2026-11-18 21:32:43"
 };
