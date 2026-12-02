@@ -10,37 +10,45 @@ const ipoData = {
             "Name": "Monomark Engineering",
             "Starting": "02 Dec 2026",
             "Ending": "04 Dec 2026",
-            "GMP_Percentage": "23.08%"
+            "GMP_Percentage": "27.69%"
         },
         {
             "Name": "Swara Baby Products",
             "Starting": "02 Dec 2026",
             "Ending": "04 Dec 2026",
-            "GMP_Percentage": "1.80%"
+            "GMP_Percentage": "1.58%"
         },
         {
             "Name": "Encube Ethicals",
             "Starting": "03 Dec 2026",
             "Ending": "07 Dec 2026",
-            "GMP_Percentage": "28.31%"
+            "GMP_Percentage": "28.46%"
+        },
+        {
+            "Name": "Integris Medtech",
+            "Starting": "04 Dec 2026",
+            "Ending": "08 Dec 2026",
+            "GMP_Percentage": "3.81%"
+        },
+        {
+            "Name": "Travelstack Tech",
+            "Starting": "04 Dec 2026",
+            "Ending": "08 Dec 2026",
+            "GMP_Percentage": "0.00%"
         }
     ],
     "other_mainboard_ipos": [
         {
-            "Name": "Integris Medtech",
-            "GMP_Percentage": "5.07%"
-        },
-        {
-            "Name": "Tmc Transformers (India)",
-            "GMP_Percentage": "8.72%"
-        },
-        {
-            "Name": "Travelstack Tech",
+            "Name": "Gujarat Victory Forging",
             "GMP_Percentage": "0.00%"
         },
         {
+            "Name": "Tmc Transformers (India)",
+            "GMP_Percentage": "4.75%"
+        },
+        {
             "Name": "Foodlink F&B Holdings",
-            "GMP_Percentage": "0.65%"
+            "GMP_Percentage": "0.52%"
         },
         {
             "Name": "Mahanadi Coalfields",
@@ -49,11 +57,7 @@ const ipoData = {
         {
             "Name": "Crystal Crop Protection",
             "GMP_Percentage": "6.25%"
-        },
-        {
-            "Name": "Bombay Coated and Special Steels",
-            "GMP_Percentage": "9.76%"
         }
     ],
-    "last_updated": "2026-12-01 21:00:29"
+    "last_updated": "2026-12-02 13:58:33"
 };
